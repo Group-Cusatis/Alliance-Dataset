@@ -14,7 +14,7 @@ The LDPM material parameters are listed in [Appendix A, Table A1](docs/appendix-
 
 Spatial variability is introduced through two correlated random multiplier fields applied to material strengths and fracture energies. The fields are evaluated at facet centers using EOLE, with a nominal coefficient of variation of 14%, a correlation length of 40 mm, and a cross-correlation coefficient of 0.8.
 
-The simulations are performed in OAS under displacement-controlled loading at the top midspan, using rigid loading and support plates. The prescribed vertical displacement increases linearly from zero to −0.2 mm over a loading-time interval of 0.5 s. The steady-state nonlinear solver uses PardisoLDLT, a convergence tolerance of $5\times10^{-4}$, and a maximum of 150 iterations per step.
+The simulations are performed in OAS under displacement-controlled loading at the top midspan, using rigid loading and support plates. The prescribed vertical displacement increases linearly from zero to −0.2 mm over a loading-time interval of 0.5 s.
 
 Each simulation contains **1,000 loading steps**, with a fixed time increment of **Δt = 0.0005 s**. Both `LD.out` and `solver.out` contain records for all 1,000 steps, covering times from 0.0005 to 0.5 s. Convergence flags and error measures are recorded in `solver.out` for each step.
 
