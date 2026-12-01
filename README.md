@@ -14,3 +14,9 @@ Install Git LFS, then run:
 git lfs install
 git clone https://github.com/Group-Cusatis/Stress-Strain-data.git
 ```
+
+## Simulation Results
+
+Results for fifth, half, and unnotched cases at sizes 50, 100, and 200, meshes 1 through 6.
+
+Paths follow `Simulation Results/<case><size>/mesh<number>/`, with the contents of each original `results` directory placed directly inside. Directories named `old` are excluded. Result files use Git LFS.
