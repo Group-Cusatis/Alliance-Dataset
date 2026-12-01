@@ -20,7 +20,7 @@ Each simulation contains **1,000 loading steps**, with a fixed time increment of
 
 ## Cell Stress and Strain Reconstruction
 
-Facet-level outputs are converted into cell-level stress and strain tensors using a joint energy-preserving reconstruction method, labeled **EP-J**, with $k_0=1$. The method adjusts both tensors to preserve the cell-averaged stress–strain work measure while remaining close to their least-squares estimates. The formulation is summarized in [Appendix D](docs/appendix-d-joint-energy-preserving-reconstruction.md).
+Facet-level outputs are converted into cell-level stress and strain tensors using a joint energy-preserving reconstruction method, labeled **EP-J**, with $k_0=1$. The method adjusts both tensors to preserve the cell-averaged stress–strain work measure while remaining close to their least-squares estimates.
 
 Each simulation includes **100 cell-result snapshots**, saved at selected steps using the same nonuniform sampling schedule across all 54 simulations. The complete list of saved steps and corresponding times is provided in [Appendix B, Table B1](docs/appendix-b-snapshot-schedule.md).
 
