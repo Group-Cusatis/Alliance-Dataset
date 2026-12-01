@@ -1,0 +1,87 @@
+
+// ================================================================================
+// CHRONO WORKBENCH - github.com/Concrete-Chrono-Development/chrono-preprocessor
+//
+// Copyright (c) 2023 
+// All rights reserved. 
+//
+// Use of the code that generated this file is governed by a BSD-style license that
+// can be found in the LICENSE file at the top level of the distribution and at
+// github.com/Concrete-Chrono-Development/chrono-preprocessor/blob/main/LICENSE
+//
+// ================================================================================
+// Chrono Workbench Parameter File
+// ================================================================================
+// 
+// Chrono Workbench developed by Northwestern University
+//
+// ================================================================================
+        
+
+constitutiveEQ = Concrete-Failure-V1
+matParaSet = Custom Parameters
+numCPU = 1
+numIncrements = 10
+maxIter = 50000
+placementAlg = Trial-and-Error
+geoType = Notched Prism - Square
+dimensions = ['350.00 mm', '50.00 mm', '100.00 mm', '2.00 mm', '20.00 mm']
+cadFile = 
+minPar_sim = 5.0
+maxPar_sim = 10.0
+minPar_exp = 5.0
+maxPar_exp = 10.0
+fullerCoef = 0.6
+sieveCurveDiameter = 0, 0.0507, 0.12674, 0.22814, 0.48162, 0.98859, 1.97719, 3.9924, 4.99366, 5.58935, 6.29911, 8.01014, 10
+sieveCurvePassing = 0, 0.0113636, 0.0290404, 0.0744949, 0.2045455, 0.2790404, 0.3333333, 0.4217172, 0.5, 0.5618687, 0.6287879, 0.7714646, 1
+wcRatio = 0.63
+densityWater = 1e-09
+cementC = 2.86e-10
+flyashC = 0.0
+silicaC = 0.0
+scmC = 0.0
+cementDensity = 3.15e-09
+flyashDensity = 7e-10
+silicaDensity = 2.8e-09
+scmDensity = 5e-10
+airFrac1 = 0.03
+fillerC = 0.0
+fillerDensity = 0.0
+airFrac2 = 0.03
+htcToggle = Off
+htcLength = 0.0
+fiberToggle = Off
+fiberCutting = Off
+fiberDiameter = 0.0
+fiberLength = 0.0
+fiberVol = 0.0
+fiberOrientation1 = 0.0
+fiberOrientation2 = 0.0
+fiberOrientation3 = 0.0
+fiberPref = 0.0
+fiberFile = 
+multiMatToggle = Off
+multiMatFile = 
+aggFile = 
+multiMatRule = 9
+grainAggMin = 0.0
+grainAggMax = 0.0
+grainAggFuller = 0.0
+grainAggSieveD = 
+grainAggSieveP = 
+grainITZMin = 0.0
+grainITZMax = 0.0
+grainITZFuller = 0.0
+grainITZSieveD = 
+grainITZSieveP = 
+grainBinderMin = 0.0
+grainBinderMax = 0.0
+grainBinderFuller = 0.0
+grainBinderSieveD = 
+grainBinderSieveP = 
+periodicToggle = Off
+dataFilesGen = True
+visFilesGen = True
+singleTetGen = False
+modelType = Lattice Discrete Particle Model (LDPM)
+outputDir = E:/Downloads/new mesh
