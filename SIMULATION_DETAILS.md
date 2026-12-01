@@ -43,7 +43,7 @@ Each simulation-result directory contains:
 - **`solver.out`** — iteration counts, restarts, error measures, convergence flags, and elapsed time for all 1,000 steps.
 - **`cell_results/`** — 100 snapshots of reconstructed cell stress, strain, energy, and volume data.
 
-Only `mesh1` through `mesh6` are included, and subdirectories named `old` are excluded. The simulation-results collection contains **5,508 files**: 54 `LD.out` files, 54 `solver.out` files, and 5,400 cell-result snapshots.
+The simulation-results collection contains **5,508 files**: 54 `LD.out` files, 54 `solver.out` files, and 5,400 cell-result snapshots.
 
 Large mesh files and simulation-result files are stored using Git LFS, which is required to download their full contents.
 
