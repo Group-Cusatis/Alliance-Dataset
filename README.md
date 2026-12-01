@@ -1,9 +1,9 @@
 # Original Mesh
 
-Original mesh files for fifth cases at sizes 50, 100, and 200.
+Original mesh files for fifth and half cases at sizes 50, 100, and 200.
 Each case contains mesh1 through mesh6, with the original filenames and contents preserved.
 
-Data are stored under `Original Mesh/fifth_<size>/mesh<number>/`.
+Data are stored under `Original Mesh/<case>_<size>/mesh<number>/`.
 Large `.dat`, `.npy`, and `.vtk` files are stored using Git LFS.
 
 ## Download
